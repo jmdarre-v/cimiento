@@ -628,3 +628,6 @@ One line per decision the spec does not cover, with the reasoning.
   follows =, and comments only for a neon.tech host. DATABASE_URL counts as Neon only with that
   comment; any Postgres uses the name. Names are matched by provider prefix (SUPABASE_, RESEND_ and
   the rest, with or without NEXT_PUBLIC_).
+- 2026-11-21 Issue 1: the orphan question, its choices, the line saying what was done with them and
+  the stale lock notice follow --lang. The stale-lock event in --json keeps its message in English,
+  like every other --json message, so scripts that read it do not change with the language.
