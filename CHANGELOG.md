@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- `cimiento doctor` in a project without `stack.yaml` also reads the variable names in
+  `.env.example` (never the values) as evidence: `SUPABASE_*`, `RESEND_*`, `STRIPE_*` and the like,
+  and `DATABASE_URL` with a neon.tech host in a comment for Neon (#3).
 - With `--lang es`, `cimiento up` asks in Spanish what happens to resources `stack.yaml` no longer
   selects, says in Spanish what it did with them, and reports a stale lock in Spanish (#1).
 - `cimiento explain neon.tool.neonctl` and `cimiento explain netlify.tool.netlify` answer in English
