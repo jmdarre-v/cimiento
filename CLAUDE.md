@@ -38,6 +38,7 @@ test/field/     real accounts, cimiento-test- prefix, always ends with cimiento 
 - No em dashes in code comments, docs or output.
 - Never create a real cloud resource outside a goal that explicitly says field test.
 - Commit after every completed section with a conventional commit message.
+- Commits and PRs carry no Co-Authored-By, Claude-Session or Generated with Claude Code line.
 
 ## Commands
 
