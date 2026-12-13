@@ -1,5 +1,7 @@
 # cimiento
 
+[![ci](https://github.com/jmdarre-v/cimiento/actions/workflows/ci.yml/badge.svg)](https://github.com/jmdarre-v/cimiento/actions/workflows/ci.yml) [![npm](https://img.shields.io/npm/v/cimiento)](https://www.npmjs.com/package/cimiento) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ![A key changed by hand in Vercel: cimiento doctor --smoke finds it and names the fix, cimiento secret set writes the right value back and deploys, and doctor is green again](docs/demo.gif)
 
 cimiento connects your app's services, verifies the connections and helps you recover when they
